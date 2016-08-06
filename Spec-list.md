@@ -63,3 +63,8 @@ Weight per CID -- 22.17 pounds
 0-100 MPH -- 12.6 seconds  
 1/4 mile -- 13.5 seconds  
 Top speed -- 155 MPH  
+
+
+***
+source:[http://www.hemmings.com/magazine/hsx/2010/10/Sporty-Shorty---1985-Audi-Sport-quattro/3691171.html](http://www.hemmings.com/magazine/hsx/2010/10/Sporty-Shorty---1985-Audi-Sport-quattro/3691171.html)http://www.hemmings.com/magazine/hsx/2010/10/Sporty-Shorty---1985-Audi-Sport-quattro/3691171.html
+***
