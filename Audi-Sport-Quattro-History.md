@@ -12,8 +12,11 @@ That was the **Audi Sport Quattro**.
 3. cowl from B2 80 [4000 Sedan]  
 4. front doors from B2 80 [4000 Sedan]  
 5. combination of plastic and sheet metal for exterior 
-6. fiberglass/kevlar: front and rear bumpers
-7. 
+6. front bumper (custom fiberglass/kevlar blend)
+7. rear bumper (custom fiberglass/kevlar blend)
+8. [motor||Homolgated 5 cyl 20v]  ~306 hp with 258 lbft torque (5cyl , 4 valve/cyl, intercooled kkk turbo)
+9. changed guages to be more similar to audi 5000 + added center stack     
+10. escort radar detector built into ashtray  
 
 ### Criticisms of the design  
 * switched from front engine to mid engine
