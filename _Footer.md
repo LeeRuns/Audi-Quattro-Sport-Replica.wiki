@@ -1,0 +1,1 @@
+source:[http://www.hemmings.com/magazine/hsx/2010/10/Sporty-Shorty---1985-Audi-Sport-quattro/3691171.html](http://www.hemmings.com/magazine/hsx/2010/10/Sporty-Shorty---1985-Audi-Sport-quattro/3691171.html)http://www.hemmings.com/magazine/hsx/2010/10/Sporty-Shorty---1985-Audi-Sport-quattro/3691171.html
