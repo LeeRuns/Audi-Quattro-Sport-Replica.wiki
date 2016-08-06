@@ -37,7 +37,7 @@ Layout -- Front engine, four-wheel drive
 ### SUSPENSION  
 Front -- Independent MacPherson strut, gas pressure shocks, lower control arm, coil springs, 23.7mm anti-roll bar  
 Rear -- Independent Chapman strut, gas pressure shocks, lower control arm, coil springs, 19mm anti-roll bar  
-WHEELS & TIRES  
+### WHEELS & TIRES  
 Wheels -- Forged/cast-aluminum alloy, Ronal   
 Front/rear -- 15 x 9 inches  
 Tires -- Michelin Pilot Sport radials  
